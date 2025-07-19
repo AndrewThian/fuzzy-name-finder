@@ -14,9 +14,28 @@ A command-line tool for finding names in sentences with fuzzy matching support. 
 
 1. Clone or download this repository
 
-2. Install the required dependencies:
+2. Create and activate a virtual environment (recommended):
+
+**On macOS/Linux:**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+**On Windows:**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+3. Install the required dependencies:
 ```bash
 pip install -r requirements.txt
+```
+
+**Note:** To deactivate the virtual environment when you're done, simply run:
+```bash
+deactivate
 ```
 
 ## Usage
